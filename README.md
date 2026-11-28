@@ -6,6 +6,13 @@ score, missing skills, and stronger, job-tailored bullet points without making a
 
 **Stack:** Python · FastAPI · ChromaDB (vector database) · OpenRouter (embeddings + LLM) · React (Vite)
 
+![Upload screen](docs/upload.png)
+
+<details><summary>Results page (click to expand)</summary>
+
+![Results](docs/results.png)
+</details>
+
 ## Features
 - **ATS score out of 100**, combining three parts:
   - **Semantic match (45%)**: meaning-level match via embeddings + vector search
