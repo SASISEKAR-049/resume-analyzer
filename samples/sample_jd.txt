@@ -1,0 +1,11 @@
+Associate Software Engineer - AI/ML
+Requirements:
+- Strong programming skills in Python.
+- Experience building REST APIs using FastAPI, Flask or Django.
+- Hands-on experience with machine learning or computer vision projects.
+- Familiarity with LLMs, prompt engineering and RAG pipelines.
+- Working knowledge of SQL databases such as PostgreSQL or MySQL.
+- Experience with Git and version control.
+- Exposure to cloud platforms like AWS and Docker is a plus.
+- Good communication and teamwork skills.
+- B.E./B.Tech in Computer Science, ECE or related field.
